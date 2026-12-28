@@ -2612,7 +2612,7 @@
 
 "@pancakeswap/uikit@./pancakeswap-uikit-0.43.0.tgz":
   version "0.43.0"
-  resolved "./pancakeswap-uikit-0.43.0.tgz#85441a4a4c4ba4c78af0e11e3bc9cf81d48202f0"
+  resolved "./pancakeswap-uikit-0.43.0.tgz#b64494fa30a7371f115afff893281c1d6f7ce54a"
   dependencies:
     "@popperjs/core" "^2.9.2"
     "@types/lodash" "^4.14.168"
